@@ -98,7 +98,9 @@ Whatever you put inside of the if statement is entirely up to you, but you have 
         end
     end
 
-will create a package that builds itself when you import it, and the 'package.current.links' directive tells the package manager that this package is producing a library that I can depend on. Now there is some additional things to make sure the project gets put in the right folder etc, so just for reference here is the full script for 'blz'
+will create a package that builds itself when you import it, and the 'package.current.links' directive tells the package manager that this package is producing a library that I can depend on. 
+
+Now there is some additional things to make sure the project gets put in the right folder etc, so just for reference here is the full script for 'blz'
 
     local blz_project = function()
         package.current.links = { 'blz' }

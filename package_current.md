@@ -1,16 +1,11 @@
-<description>
+The current package executing. This value is a global value that should only ever be 'read', and never be modified. The package manager manages this value. It will be mostly 'nil', except during the execution of a premake5-package.lua script.
 
 ```lua
-<example>
+package.current
 ```
 
-### Parameters ###
-
-<the expected input>
-
-### Applies To ###
-
-
+### Return value ###
+The current executing package.
 
 ### Availability ###
 

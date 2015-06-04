@@ -127,3 +127,5 @@ Now there is some additional things to make sure the project gets put in the rig
         end
     end
 
+
+Some of the 'cruft' here is definitely a work in progress and may be simplified in the future. In particular the os.chdir, etc is just somewhat silly but currently very important.

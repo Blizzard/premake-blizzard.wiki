@@ -1,16 +1,19 @@
-<description>
+Setup include dependencies to a set of packages.
 
 ```lua
-<example>
+includedependencies
+{
+    'Blizzard Standard Template Library'
+}
 ```
 
 ### Parameters ###
 
-<the expected input>
+a list of package names to depend on.
 
 ### Applies To ###
 
-
+Any configuration
 
 ### Availability ###
 

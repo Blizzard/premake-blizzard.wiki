@@ -1,16 +1,12 @@
-<description>
+get the name of a package
 
+### Example ###
 ```lua
-<example>
+local p = package.get('blz_concurrent')
+if p then
+    print(p.name)
+end
 ```
-
-### Parameters ###
-
-<the expected input>
-
-### Applies To ###
-
-
 
 ### Availability ###
 

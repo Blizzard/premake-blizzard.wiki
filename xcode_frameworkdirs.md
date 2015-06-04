@@ -1,16 +1,16 @@
-<description>
+Specifies the framework search paths for the compiler.
 
 ```lua
-<example>
+xcode_frameworkdirs { "paths" }
 ```
 
 ### Parameters ###
 
-<the expected input>
+`paths` specifies a list of framework search directories. Paths should be specified relative to the currently running script file.
 
 ### Applies To ###
 
-
+Project configurations.
 
 ### Availability ###
 

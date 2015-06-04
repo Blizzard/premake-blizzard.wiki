@@ -2,4 +2,4 @@ For questions about **using Premake** and **authoring project scripts,** please 
 
 For discussions about **developing, customizing, or extending Premake and add-on modules**, please use the [Premake Developers Google Groups forum](https://groups.google.com/forum/#!forum/premake-development).
 
-In addition to these outside sources, you can also email #Premake Discussions <#PremakeDiscussions@blizzard.com> within premake to discuss things. Bugs should be reported [here](https://ghosthub.corp.blizzard.net/blizzard/premake/issues)
+In addition to these outside sources, you can also email [#Premake Discussions](email:#PremakeDiscussions@blizzard.com) within premake to discuss things. Bugs should be reported [here](https://ghosthub.corp.blizzard.net/blizzard/premake/issues)

@@ -51,7 +51,7 @@ To remove all generated binaries and intermediate files:
     make clean                 # to clean the default target
     make config=release clean  # to clean a different target
 
-Premake generated makefiles do not (currently) support a **make install** step. Instead, project owners are encouraged to [add an install action](Command_Line_Arguments) to their Premake scripts, which has the advantage of working with any toolset on any platform. You can check for the existence of an install action by viewing the help (run premake5 --help in the project directory).
+Premake generated makefiles do not (currently) support a **make install** step. Instead, project owners are encouraged to [add an install action](https://github.com/premake/premake-core/wiki/Command_Line_Arguments) to their Premake scripts, which has the advantage of working with any toolset on any platform. You can check for the existence of an install action by viewing the help (run premake5 --help in the project directory).
 
 [1]: http://www.cygwin.com/
 [2]: http://www.mingw.org/

@@ -129,3 +129,19 @@ Now there is some additional things to make sure the project gets put in the rig
 
 
 Some of the 'cruft' here is definitely a work in progress and may be simplified in the future. In particular the os.chdir, etc is just somewhat silly but currently very important.
+
+### advanced package thingies..
+By default the package manager relies on a particular layout. header files are expected in the 'include' folder of  package, libraries can be found in the 'libs' folder, and dlls and exes in the 'bin' folder. But sometime a package just doesn't follow any of those standards. So in order to tell the package manager that you have a layout that is entirely not according to the expected standards you can override it with the following directives.
+
+        package.current.links = { 'blz' }
+
+We've already seen this one in our package that we build from source, we needed it because there is not 'lib' folder for such a package, but we still want to export a particular link dependency. Obviously for a package that does have libs, but in a completely different folder you can specify the libraries explicitly with the same directive.
+
+        package.current.includes = { 'foo', 'bar' }
+
+Say for example your package has a foo and bar folder, and both contain header files that should be easy to include. Instead of reorganizing your folder structure you can simply override the default behavior of the package manager, and explicitly reference the include folders that needs to be exported. When a user now uses an 'includedepenendies' with your package in it, that user now gets the foo and bar folders added to its include paths, instead of the 'include' folder.
+
+        package.current.bindirs = { 'foo', 'bar' }
+
+Same applies to the 'bin' folder.
+

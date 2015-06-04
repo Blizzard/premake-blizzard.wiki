@@ -167,3 +167,5 @@ Same applies to the 'bin' folder.
 ```lua
 package.current.bindirs = { 'foo', 'bar' }
 ```
+
+**NOTE:** The package manager simply believes you are right. So if you specify a folder that does not exist, or otherwise completely go off the reservation, premake will just keep on generating a project that comes right with you.

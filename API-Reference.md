@@ -1,6 +1,6 @@
 The official API Reference can be found [here](https://github.com/premake/premake-core/wiki/Project-API), which will give you the majority of available Premake keywords. And since Premake is entirely based on Lua you can also use the full Lua API as well as some [additional](https://github.com/premake/premake-core/wiki/Lua-Library-Additions) Lua functions that Premake adds.
 
-Apart from those API's, our blizzard module adds some other Project API's to support our package management system.
+Apart from those APIs, our blizzard module adds some other Project APIs to support our package management system.
 
 ---
 
@@ -44,6 +44,8 @@ Apart from those API's, our blizzard module adds some other Project API's to sup
 * [bnet.projects_dir](bnet_projects_dir)
 
 ---
+
+The following APIs are specific to the xcode back-end and are not related to package management. Some of these may in the future be generalized to be recognized by other back-ends, such as the gmake back-end, by removing the xcode_ prefix.
 
 * [xcode_settings](xcode_settings)
 * [xcode_filesettings](xcode_filesettings)

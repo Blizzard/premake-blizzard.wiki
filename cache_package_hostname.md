@@ -1,16 +1,12 @@
-<description>
+Allows you to override the http server used to serve packages. The default is "http://package.battle.net", and generally you just don't touch this.
 
 ```lua
-<example>
+cache.package_hostname = "http://package.battle.net"
 ```
-
-### Parameters ###
-
-<the expected input>
 
 ### Applies To ###
 
-
+global scope.
 
 ### Availability ###
 

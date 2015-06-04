@@ -3,7 +3,7 @@ Welcome to the **Premake 5 User Guide!** Here you'll find both links to the offi
 # Getting Started
 * ['Official' documentation](https://github.com/premake/premake-core/wiki)
 * Getting Premake
-* [Using Premake](Using_Premake)
+* [Using Premake](Using Premake)
 * Building Premake
 * Getting Help
 

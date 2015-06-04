@@ -1,7 +1,7 @@
 Gets a previously imported package.
 
 ```lua
-package.get(name)
+function package.get(name)
 ```
 
 ### Parameters ###

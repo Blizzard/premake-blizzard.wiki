@@ -1,16 +1,12 @@
-<description>
-
-```lua
-<example>
-```
+Same as auto_bindirs, except it will return only the first entry as a string.
 
 ### Parameters ###
 
-<the expected input>
+context is the current premake 'context', typically 'cfg' or 'prj'.
 
 ### Applies To ###
 
-
+'project' or 'config' configuration.
 
 ### Availability ###
 

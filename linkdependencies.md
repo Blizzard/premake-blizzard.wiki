@@ -8,7 +8,7 @@ linkdependencies
 }
 ```
 
-The complex form allow you to filter for specific libraries.
+The complex form allows you to filter for specific libraries.
 ```lua
 linkdependencies
 {

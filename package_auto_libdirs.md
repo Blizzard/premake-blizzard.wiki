@@ -1,16 +1,24 @@
-<description>
+Get the list of library folders from a particular package.
 
 ```lua
-<example>
+function package:auto_libdirs(context)
+```
+
+### Example ###
+```lua
+local p = package.get('blz_concurrent')
+if p then
+   local libdirs = p.auto_libdirs(context)
+end
 ```
 
 ### Parameters ###
 
-<the expected input>
+context is the current premake 'context', typically 'cfg' or 'prj'.
 
 ### Applies To ###
 
-
+'project' or 'config' configuration.
 
 ### Availability ###
 

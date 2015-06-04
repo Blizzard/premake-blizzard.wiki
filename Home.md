@@ -4,7 +4,7 @@ Welcome to the **Premake 5 User Guide!** Here you'll find both links to the offi
 * ['Official' documentation](https://github.com/premake/premake-core/wiki)
 * [Getting Premake](Getting Premake)
 * [Using Premake](Using Premake)
-* [Building Premake](Building Premake)
+* [Building Premake](https://github.com/premake/premake-core/wiki/Building_Premake)
 * [Getting Help](Getting Help)
 
 # Blizzard Specific Extensions

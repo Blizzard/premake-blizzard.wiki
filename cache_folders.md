@@ -1,16 +1,13 @@
-<description>
+Allows you to specify what search folders the package manager can use to search for local versions of a package. The package manager uses a first hit approach, and the order you specify is preserved.
 
+### Example ###
 ```lua
-<example>
+cache.folders = { 'foo', 'bar' }
 ```
-
-### Parameters ###
-
-<the expected input>
 
 ### Applies To ###
 
-
+global scope.
 
 ### Availability ###
 

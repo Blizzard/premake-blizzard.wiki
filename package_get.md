@@ -1,16 +1,24 @@
-<description>
+Gets a previously imported package.
 
 ```lua
-<example>
+package.get(name)
 ```
 
 ### Parameters ###
 
-<the expected input>
+The name of a package to get.
 
-### Applies To ###
+### Return value ###
 
+nil if the package could not be found, otherwise a pointer to a package.
 
+### Example ###
+```lua
+local p = package.get('blz_concurrent')
+if not p then
+   print('blz_concurrent was not imported')
+end
+```
 
 ### Availability ###
 

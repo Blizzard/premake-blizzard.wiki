@@ -6,7 +6,7 @@ cache.location_override = "c:\\package_cache"
 
 ### Applies To ###
 
-global scope.
+global scope, and should typically only be set once in your startup script.
 
 ### Availability ###
 

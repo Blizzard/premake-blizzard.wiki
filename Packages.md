@@ -3,11 +3,13 @@ Blizzard's version of premake adds package management to the system. It allows u
 ## Using packages
 Using a package start with importing a particular version that you'd like to use for the project.
 
+```lua
     import
     {
         ['Blizzard Standard Template Library'] = '0.1',
         ['blz_concurrent'] = '1.0',
     }
+```
 
 Because this is a lua table, which is simple a hashmap, the order is not guaranteed to be the order in which you declare packages. In general the order isn't all that important, so this is not a big problem, however when order is required you can achieve this by having multiple import blocks like so.
 

@@ -43,4 +43,85 @@ or if you want to use the shortcut, and do both at the same time
         'Blizzard Standard Template Library'
     }
 
+You can also set up filters for libs, the easy way to do this is by using the following syntax
+
+    linkdependencies
+    {
+        ['DirectX SDK'] = { 'd3d9', 'd3dx9' }
+    }
+
+The above basically says, link against the DirectX SDK, but only to the d3d9 and d3dx9 libraries. Not that the strings in the filter table are actual 'regex' expressions, so in the above case if there are any other libraries in the DirectX SDK package that contain the words 'd3d9' or 'd3dx9' it will also match and hence link against those libraries. This can be easy prevented for example by using '^d3d9.lib' instead. In addition to a table of strings, you can also provide a table of callbacks, like so:
+
+    function filterDirectX(link)
+       return string.match(link, 'd3d9')
+    end
+
+    linkdependencies
+    {
+        ['DirectX SDK'] = { filterDirectX }
+    }
+
+And last but not least, you can provide a global import filter too, which is useful if you have multiple projects all depending on the same package that all require the same filter.
+
+    local not_protobuf_lite = function(link)
+        return string.match(link, 'libprotobuf') and not string.match(link, 'libprotobuf%-lite')
+    end
+ 
+    importlibfilter
+    {
+        ["libunwind"] = {'*', 'unwind%-x86_64'}, --on linux these special libs need to link last
+        ["Blizzard Protocol Buffers"] = { not_protobuf_lite }, --only need this lib
+    }
+
+
+## Creating a package
+If your package needs to execute some premake script on import you can include a premake5-package.lua script in the root of your package archive. Only the premake5-package.lua in the 'noarch' or 'universal' package archive will be executed, since those are the only two imported during an 'import'.
+
+Each premake5-package.lua is loaded and expected to return a function that the package manager can execute at the right time. A well-formed premake5-package.lua has at least the following bit of code in it.
+
+    return function(operation)
+        if operation == 'project' then 
+        end
+    end
+
+The operation argument specifies at what stage the package is being used, currently 'operation' will only ever be 'project', which is called during an 'import'. 
+
+Whatever you put inside of the if statement is entirely up to you, but you have the entire premake API to your disposal, so something as simple as 
+
+    return function(operation)
+        if operation == 'project' then 
+            package.current.links = { 'mypackage' }
+
+            project 'mypackage'
+                kind 'StaticLib'
+                files { '**.cpp' }
+        end
+    end
+
+will create a package that builds itself when you import it, and the 'package.current.links' directive tells the package manager that this package is producing a library that I can depend on. Now there is some additional things to make sure the project gets put in the right folder etc, so just for reference here is the full script for 'blz'
+
+    local blz_project = function()
+        package.current.links = { 'blz' }
+
+        project 'blz'
+            kind 'StaticLib'
+
+            targetdir ( bnet.lib_dir )
+            objdir ( path.join(bnet.obj_dir, 'blz') )
+            location ( path.join(bnet.projects_dir, 'packages') )
+
+            warnings 'Off'
+
+            includedirs { 'include' }
+
+            files { 'include/**.h', 'src/**.cpp' }
+    end
+
+    local cwd = os.getcwd()
+    return function(operation)
+        if operation == 'project' then
+            os.chdir(cwd)
+            blz_project()
+        end
+    end
 

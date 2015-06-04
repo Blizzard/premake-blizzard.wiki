@@ -1,16 +1,24 @@
-<description>
+Get the list of executables/dlls from a particular package.
 
 ```lua
-<example>
+function package:auto_bincopy(context)
+```
+
+### Example ###
+```lua
+local p = package.get('blz_concurrent')
+if p then
+   local bins = p.auto_bincopy(context)
+end
 ```
 
 ### Parameters ###
 
-<the expected input>
+context is the current premake 'context', typically 'cfg' or 'prj'.
 
 ### Applies To ###
 
-
+'project' or 'config' configuration.
 
 ### Availability ###
 

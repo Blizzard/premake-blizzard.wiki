@@ -2,6 +2,8 @@ The official API Reference can be found [here](https://github.com/premake/premak
 
 Apart from those API's, our blizzard module adds some other Project API's to support our package management system.
 
+---
+
 * import
 * includedependencies
 * linkdependencies
@@ -25,7 +27,6 @@ Apart from those API's, our blizzard module adds some other Project API's to sup
 * package:auto_bincopy	
 * package:auto_binpath	
 * package:auto_includepath
-
 
 ---
 

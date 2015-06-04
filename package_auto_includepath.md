@@ -1,16 +1,20 @@
-<description>
+Same as auto_includes, except it will only return the first entry as a string.
 
+### Example ###
 ```lua
-<example>
+local p = package.get('blz_concurrent')
+if p then
+   local path = p.auto_includepath(context)
+end
 ```
 
 ### Parameters ###
 
-<the expected input>
+context is the current premake 'context', typically 'cfg' or 'prj'.
 
 ### Applies To ###
 
-
+'project' or 'config' configuration.
 
 ### Availability ###
 

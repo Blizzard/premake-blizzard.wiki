@@ -1,16 +1,12 @@
-<description>
+Allows you to specify a path to where the package manager can download packages to that it cannot find locally.
 
 ```lua
-<example>
+cache.location_override = "c:\\package_cache"
 ```
-
-### Parameters ###
-
-<the expected input>
 
 ### Applies To ###
 
-
+global scope.
 
 ### Availability ###
 

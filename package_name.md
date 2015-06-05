@@ -1,4 +1,4 @@
-get the name of a package
+Get the name of a package. Unlike the package.get function, this is a member of a package.
 
 ### Example ###
 ```lua
